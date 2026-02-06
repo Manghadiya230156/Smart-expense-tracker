@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Budget Setup</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #f3f7fb;
+        }
+
+        /* Header */
+        .header {
+            background: white;
+            padding: 20px 40px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .header h2 {
+            margin: 0;
+        }
+
+        .header p {
+            margin: 5px 0 0;
+            color: #666;
+        }
+
+        /* Main Card */
+        .container {
+            width: 70%;
+            margin: 40px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+        }
+
+        .step {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .step span {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            width: 40px;
+            height: 40px;
+            line-height: 40px;
+            border-radius: 50%;
+            font-weight: bold;
+        }
+
+        /* Budget Cards */
+        .card {
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+        }
+
+        .card h3 {
+            margin: 0 0 5px;
+        }
+
+        .card p {
+            margin: 0 0 15px;
+            color: #555;
+        }
+
+        .card input {
+            width: 100%;
+            padding: 12px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        /* Colors */
+        .food {
+            background: #ecfdf5;
+            border: 1px solid #86efac;
+        }
+
+        .travel {
+            background: #fff7ed;
+            border: 1px solid #fdba74;
+        }
+
+        .others {
+            background: #f5f3ff;
+            border: 1px solid #c4b5fd;
+        }
+
+        .saving {
+            background: #eff6ff;
+            border: 1px solid #93c5fd;
+        }
+
+        /* Summary */
+        .summary {
+            background: #0f172a;
+            color: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 30px;
+        }
+
+        .summary div {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+        }
+
+        /* Button */
+        .btn {
+            margin-top: 30px;
+        }
+
+        .btn button {
+            width: 100%;
+            padding: 15px;
+            font-size: 18px;
+            background: linear-gradient(to right, #2563eb, #4f46e5);
+            border: none;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .btn button:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h2>Budget Setup</h2>
+        <p>Set your daily spending limits</p>
+    </div>
+
+    <div class="container">
+
+        <div class="step">
+            <span>2</span>
+            <h2>Daily Budget Fixing</h2>
+            <p>Set your daily budget limits for different categories and your saving goal</p>
+        </div>
+
+        <div class="card food">
+            <h3>Food & Dining</h3>
+            <p>Daily budget for meals and snacks</p>
+            <input type="number" placeholder="₹ Enter daily food budget">
+        </div>
+
+        <div class="card travel">
+            <h3>Travel & Transportation</h3>
+            <p>Daily budget for commute and travel</p>
+            <input type="number" placeholder="₹ Enter daily travel budget">
+        </div>
+
+        <div class="card others">
+            <h3>Others</h3>
+            <p>Daily budget for miscellaneous expenses</p>
+            <input type="number" placeholder="₹ Enter daily others budget">
+        </div>
+
+        <div class="card saving">
+            <h3>Daily Saving Goal</h3>
+            <p>Amount you want to save each day</p>
+            <input type="number" placeholder="₹ Enter daily saving target">
+        </div>
+
+        <div class="summary">
+            <div>
+                <span>Total Daily Spending Limit:</span>
+                <span>₹0.00</span>
+            </div>
+            <div>
+                <span>Daily Saving Goal:</span>
+                <span>₹0.00</span>
+            </div>
+            <hr>
+            <div>
+                <strong>Total Daily Requirement:</strong>
+                <strong>₹0.00</strong>
+            </div>
+        </div>
+
+        <div class="btn">
+            <button>Save Budget & Continue →</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
+    
