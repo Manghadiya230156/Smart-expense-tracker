@@ -1,121 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Smart Student Expense Tracker</title>
-
-  <link rel="stylesheet" href="style.css">
+  <link href="src/output.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
+<body class="bg-gray-100">
 
-<body>
+  <!-- Navbar -->
+  <nav class="bg-gradient-to-r from-green-700 to-blue-600 sticky top-0 z-50 flex justify-between items-center px-10 py-6 shadow-lg">
+    <div class="flex items-center gap-4 text-white text-3xl font-bold">
+      <i class="fas fa-wallet text-4xl"></i>
+      <span>Smart Tracker</span>
+    </div>
+    <div class="flex gap-6">
+      <a href="#" class="text-white text-lg font-semibold px-4 py-2 rounded-full hover:bg-white hover:text-blue-600 transition">Home</a>
+      <a href="lab2.html" class="text-white text-lg font-semibold px-4 py-2 rounded-full hover:bg-white hover:text-blue-600 transition">About</a>
+      <a href="auth.html" class="text-white text-lg font-semibold px-4 py-2 rounded-full hover:bg-white hover:text-blue-600 transition">Register/Login</a>
+    </div>
+  </nav>
 
-<!-- ================= NAVBAR ================= -->
-<nav class="main-navbar">
-  <div class="nav-brand">
-    <i class="fas fa-wallet"></i>
-    <span>Smart Tracker</span>
-  </div>
+  <!-- Header -->
+   <div class=" bg-gradient-to-br from-blue-600 via-indigo-600 to-purple-700 bg-[url('https://copilot.microsoft.com/th/id/BCO.04d6026c-2942-4fd6-a228-b5f2d9ca388b.png')] bg-cover bg-center min-h-screen">
+  <header class="py-16 gap-10">
+    <!-- Jar Image -->
+     <div class="flex justify-center">
+    <img src="https://img.freepik.com/premium-photo/savings-jar-with-coins-concept-financial-planning-budgeting_551983-3001.jpg"
+     alt="College savings jar"
+     class="w-40 h-40 md:w-64 md:h-64 rounded-full border-4 border-blue-600 object-cover shadow-lg mb-11">
 
-  <div class="nav-links">
-    <a href="#">Home</a>
-    <a href="lab2.html">About</a>
-    <a href="forms.html">Register</a>
-    <a href="login.html">Login</a>
-  </div>
-</nav>
+     </div>
 
-<!-- ======================================================
-     HEADER SECTION
-====================================================== -->
-<header class="main-header">
-
-  <!-- Dark overlay -->
-  <div class="header-overlay">
-
-    <div class="header-content">
-
-      <!-- Profile Image -->
-      <img
-        src="https://www.upromise.com/articles/wp-content/uploads/sites/3/2021/08/AdobeStock_93185620-1024x749.jpg"
-        alt="Student expense management"
-        class="header-image"
-      >
-
-      <!-- Text Box -->
-      <div class="header-text">
-        <h1>Smart Student Expense Tracker</h1>
-        <p>Manage • Track • Save • Succeed</p>
+    <!-- Text -->
+    <div class="text-center md:text-left">
+      <div class="flex justify-center">
+      <h1 class="text-4xl font-bold text-white">Smart Expense Tracker</h1>
       </div>
+      <div class="flex justify-center">
+      <p class="text-lg text-white mt-3">Manage • Track • Save • Succeed</p>
+      </div>
+    </div>
+  </header>
 
+ <div class="text-center">
+  <a href="budget.html">
+    <button class="bg-gradient-to-br from-blue-600 via-indigo-600 to-purple-700 text-white font-semibold py-3 px-6 rounded-full shadow-md hover:scale-105 hover:shadow-lg transition duration-300 ease-in-out">
+      Let's do savings
+    </button>
+  </a>
+</div>
+
+
+  <!-- Features -->
+  <section class=" py-16 px-8">
+    <div class="text-center text-white mb-16">
+      <h2 class="text-5xl font-bold">Master Your Finances</h2>
+      <h3 class="text-2xl mt-4">Smart tools designed to take control of their spending</h3>
     </div>
 
-  </div>
-</header>
-
-<!-- ================= MIDDLE SECTION ================= -->
-<section class="features-section">
-  <div class="features-overlay">
-
-    <div class="features-heading">
-      <h2>Master Your Finances</h2>
-      <h3>Smart tools designed for students to take control of their spending</h3>
-    </div>
-
-    <div class="features-container">
-
-      <article class="feature-card">
-        <div class="feature-icon"><i class="fas fa-wallet"></i></div>
-        <h2>Daily Expense & Budget</h2>
-        <p>
-          Set daily budgets for food, travel and savings.
-          Track every expense with date and category.
-        </p>
+    <div class="flex flex-wrap justify-center gap-10">
+      <!-- Card 1 -->
+      <article class="bg-white w-[360px] p-8 rounded-2xl text-center shadow-2xl hover:scale-105 transition">
+        <div class="bg-gradient-to-tr from-blue-600 to-green-700 text-white w-20 h-20 rounded-xl flex items-center justify-center text-3xl mb-6 shadow-lg ml-28">
+          <i class="fas fa-wallet"></i>
+        </div>
+        <h2 class="text-2xl font-bold text-blue-900 mb-4">Daily Expense & Budget</h2>
+        <p class="text-gray-700">Set daily budgets for food, travel and savings. Track every expense with date and category.</p>
       </article>
 
-      <article class="feature-card">
-        <div class="feature-icon"><i class="fas fa-bell"></i></div>
-        <h2>Smart Alerts</h2>
-        <p>
-          Get instant alerts when your expenses
-          cross the defined budget limit.
-        </p>
-      </article> 
+      <!-- Card 2 -->
+      <article class="bg-white w-[360px] p-8 rounded-2xl text-center shadow-2xl hover:scale-105 transition">
+        <div class="bg-gradient-to-tr from-blue-600 to-green-700 text-white w-20 h-20 rounded-xl flex items-center justify-center text-3xl mb-6 shadow-lg ml-28">
+          <i class="fas fa-bell"></i>
+        </div>
+        <h2 class="text-2xl font-bold text-blue-900 mb-4">Smart Alerts</h2>
+        <p class="text-gray-700">Get instant alerts when your expenses cross the defined budget limit.</p>
+      </article>
 
-      <article class="feature-card">
-        <div class="feature-icon"><i class="fas fa-chart-pie"></i></div>
-        <h2>Reports & Dashboard</h2>
-        <p>
-          Visual charts, monthly summaries
-          and savings progress reports.
-        </p>
-      </article> 
-
+      <!-- Card 3 -->
+      <article class="bg-white w-[360px] p-8 rounded-2xl text-center shadow-2xl hover:scale-105 transition">
+        <div class="bg-gradient-to-tr from-blue-600 to-green-700 text-white w-20 h-20 rounded-xl flex items-center justify-center text-3xl mb-6 shadow-lg ml-28">
+          <i class="fas fa-chart-pie"></i>
+        </div>
+        <h2 class="text-2xl font-bold text-blue-900 mb-4">Reports & Dashboard</h2>
+        <p class="text-gray-700">Visual charts, monthly summaries and savings progress reports.</p>
+      </article>
     </div>
-
-  </div>
-</section>
-
-<!-- ================= FOOTER ================= -->
-<footer class="main-footer">
-  <div class="footer-content">
-
-    <h2>Contact Us</h2>
+  </section>
+</div>
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center py-12">
+    <h2 class="text-3xl font-bold mb-4">Contact Us</h2>
     <p>📍 Ahmedabad, Gujarat, India</p>
     <p>📞 +91 9XXXXXXXXX</p>
-    <p>📧 smartstudent@gmail.com</p>
-
-    <div class="social-icons">
-      <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
-      <a href="#"><i class="fa-brands fa-facebook"></i></a>
-      <a href="#"><i class="fa-brands fa-instagram"></i></a>
-    </div>
-
-    <p>© 2026 Smart Student Expense Tracker</p>
-  </div>
-</footer>
+    <p>📧 smartstudent@example.com</p>
+  </footer>
 
 </body>
 </html>
