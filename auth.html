@@ -1,200 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Student Expense Tracker</title>
-
-<style>
-* {
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
-
-body {
-    margin: 0;
-    min-height: 100vh;
-    background: linear-gradient(135deg, #2563eb, #6d28d9);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    color: white;
-}
-
-/* TOP LOGO */
-.logo {
-    width: 70px;
-    height: 70px;
-    background: white;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 20px;
-    color: #2563eb;
-    font-size: 28px;
-    font-weight: bold;
-}
-
-/* TITLE */
-h1 {
-    margin: 0;
-    font-size: 36px;
-}
-
-.subtitle {
-    margin: 8px 0 30px;
-    opacity: 0.9;
-}
-
-/* CARD */
-.card {
-    background: white;
-    color: black;
-    width: 420px;
-    padding: 30px;
-    border-radius: 20px;
-    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
-}
-
-/* TABS */
-.tabs {
-    display: flex;
-    background: #f1f5f9;
-    border-radius: 12px;
-    padding: 5px;
-    margin-bottom: 25px;
-}
-
-.tab {
-    flex: 1;
-    padding: 12px;
-    text-align: center;
-    border-radius: 10px;
-    font-weight: bold;
-}
-
-.tab.active {
-    background: #2563eb;
-    color: white;
-}
-
-/* FORM */
-label {
-    font-weight: bold;
-    display: block;
-    margin-bottom: 6px;
-}
-
-.field {
-    position: relative;
-    margin-bottom: 18px;
-}
-
-.field input {
-    width: 100%;
-    padding: 12px 12px 12px 40px;
-    border-radius: 10px;
-    border: 1px solid #cbd5f5;
-    font-size: 15px;
-}
-
-.field span {
-    position: absolute;
-    left: 12px;
-    top: 50%;
-    transform: translateY(-50%);
-    color: #6b7280;
-}
-
-/* BUTTON */
-.btn {
-    width: 100%;
-    padding: 14px;
-    border: none;
-    border-radius: 12px;
-    font-size: 16px;
-    background: linear-gradient(to right, #2563eb, #4f46e5);
-    color: white;
-    cursor: pointer;
-    margin-top: 10px;
-}
-
-/* FOOT LINKS */
-.bottom-text {
-    text-align: center;
-    margin-top: 18px;
-    font-size: 14px;
-}
-
-.bottom-text a {
-    color: #2563eb;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-/* FOOTER */
-.footer {
-    margin-top: 40px;
-    font-size: 14px;
-    opacity: 0.9;
-}
-</style>
+  <meta charset="UTF-8">
+  <title>Student Expense Tracker</title>
+  <link href="src/output.css" rel="stylesheet">
 </head>
+<body class="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-blue-600 to-purple-700 text-white">
 
-<body>
+  <!-- Logo -->
+  <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mb-5 text-blue-600 text-2xl font-bold">
+    🎓
+  </div>
 
-<div class="logo">🎓</div>
+  <!-- Title -->
+  <h1 class="text-3xl font-bold">Student Expense Tracker</h1>
+  <p class="mt-2 mb-6 opacity-90">Manage your finances smartly</p>
 
-<h1>Student Expense Tracker</h1>
-<p class="subtitle">Manage your finances smartly</p>
-
-<div class="card">
+  <!-- Card -->
+  <div class="bg-white text-black w-full max-w-md p-6 rounded-2xl shadow-xl">
 
     <!-- Tabs -->
-    <div class="tabs">
-        <div class="tab">Login</div>
-        <div class="tab active">Register</div>
+    <div class="flex bg-slate-100 rounded-xl p-1 mb-6">
+      <button class="flex-1 py-2 text-center rounded-lg font-bold">Login</button>
+      <button class="flex-1 py-2 text-center rounded-lg font-bold bg-blue-600 text-white">Register</button>
     </div>
 
     <!-- Register Form -->
-    <label>Full Name</label>
-    <div class="field">
-        <span>👤</span>
-        <input type="text" placeholder="Enter your name">
-    </div>
+    <label class="block font-semibold mb-2">Full Name</label>
+    <input type="text" placeholder="Enter your name"
+      class="w-full px-4 py-2 mb-4 border rounded-lg focus:outline-none ">
 
-    <label>Email</label>
-    <div class="field">
-        <span>✉</span>
-        <input type="email" placeholder="Enter your email">
-    </div>
+    <label class="block font-semibold mb-2">Email</label>
+    <input type="email" placeholder="Enter your email"
+      class="w-full px-4 py-2 mb-4 border rounded-lg focus:outline-none">
 
-    <label>Password</label>
-    <div class="field">
-        <span>🔒</span>
-        <input type="password" placeholder="Enter your password">
-    </div>
+    <label class="block font-semibold mb-2">Password</label>
+    <input type="password" placeholder="Enter your password"
+      class="w-full px-4 py-2 mb-4 border rounded-lg focus:outline-none">
 
-    <label>Confirm Password</label>
-    <div class="field">
-        <span>🔒</span>
-        <input type="password" placeholder="Confirm your password">
-    </div>
+    <label class="block font-semibold mb-2">Confirm Password</label>
+    <input type="password" placeholder="Confirm your password"
+      class="w-full px-4 py-2 mb-6 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
 
-    <a href="budget.html" class="btn">Create account</a>
-
-    <div class="bottom-text">
-        Already have an account? <a href="#">Login</a>
-    </div>
-
-</div>
+    <button class="w-full py-3 bg-gradient-to-r from-blue-600 to-indigo-700 text-white font-semibold rounded-lg hover:opacity-90 transition">
+      Create Account
+    </button>
 
 
-
-<div class="footer">
-    Secure student expense management system
-</div>
+  <!-- Footer -->
+  <p class="mt-8 text-sm opacity-90">Secure student expense management system</p>
 
 </body>
 </html>
