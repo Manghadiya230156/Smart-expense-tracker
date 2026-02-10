@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Expense Tracker</title>
+  <link href="src/output.css" rel="stylesheet">
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-blue-600 to-purple-700 text-white">
+
+  <!-- Logo -->
+  <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mb-5 text-blue-600 text-2xl font-bold">
+    🎓
+  </div>
+
+  <!-- Title -->
+  <h1 class="text-3xl font-bold">Student Expense Tracker</h1>
+  <p class="mt-2 mb-6 opacity-90">Manage your finances smartly</p>
+
+  <!-- Card -->
+  <div class="bg-white text-black w-full max-w-md p-6 rounded-2xl shadow-xl">
+
+    <!-- Tabs -->
+    <div class="flex bg-slate-100 rounded-xl p-1 mb-6">
+      <button class="flex-1 py-2 text-center rounded-lg font-bold">Login</button>
+      <button class="flex-1 py-2 text-center rounded-lg font-bold bg-blue-600 text-white">Register</button>
+    </div>
+
+    <!-- Register Form -->
+    <label class="block font-semibold mb-2">Full Name</label>
+    <input type="text" placeholder="Enter your name"
+      class="w-full px-4 py-2 mb-4 border rounded-lg focus:outline-none ">
+
+    <label class="block font-semibold mb-2">Email</label>
+    <input type="email" placeholder="Enter your email"
+      class="w-full px-4 py-2 mb-4 border rounded-lg focus:outline-none">
+
+    <label class="block font-semibold mb-2">Password</label>
+    <input type="password" placeholder="Enter your password"
+      class="w-full px-4 py-2 mb-4 border rounded-lg focus:outline-none">
+
+    <label class="block font-semibold mb-2">Confirm Password</label>
+    <input type="password" placeholder="Confirm your password"
+      class="w-full px-4 py-2 mb-6 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+    <button class="w-full py-3 bg-gradient-to-r from-blue-600 to-indigo-700 text-white font-semibold rounded-lg hover:opacity-90 transition">
+      Create Account
+    </button>
+
+
+  <!-- Footer -->
+  <p class="mt-8 text-sm opacity-90">Secure student expense management system</p>
+
+</body>
+</html>
