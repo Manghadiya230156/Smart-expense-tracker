@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7-Day Finance Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="./src/output.css" rel="stylesheet">
+</head>
+
+<body class="bg-slate-100 min-h-screen flex flex-col items-center p-6">
+
+<section class="bg-gray-50 py-16 px-6 w-full">
+  <div class="max-w-6xl mx-auto text-center">
+    <!-- Title -->
+    <h2 class="text-3xl font-bold text-gray-800 mb-2">What Users Love</h2>
+    <p class="text-gray-600 mb-12">Hear from people who've transformed their financial lives.</p>
+
+    <!-- Testimonials Grid -->
+    <div class="grid md:grid-cols-3 gap-8 mb-16">
+      
+      <!-- Testimonial 1 -->
+      <div class="bg-white shadow-lg rounded-lg p-6 flex flex-col items-center">
+        <div class="flex text-yellow-400 mb-4">
+          <span>★★★★★</span>
+        </div>
+        <p class="text-gray-700 text-sm mb-4">
+          "This smart Expense pilot app helps me monitor my daily, weekly, monthly, and yearly expenses along with my savings — all on a single, easy-to-use dashboard. It comes with multiple categories to help me understand where my money goes and manage my finances effortlessly. A simple, clean, and effective solution for anyone who wants better control over their spending. Do give it a try! it's really helpful 👍"
+        </p>
+        <div class="mt-auto text-gray-900 font-semibold">SY - Sujata Yadav</div>
+        <div class="text-gray-500 text-sm">Professional</div>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="bg-white shadow-lg rounded-lg p-6 flex flex-col items-center">
+        <div class="flex text-yellow-400 mb-4">
+          <span>★★★★★</span>
+        </div>
+        <p class="text-gray-700 text-sm mb-4">
+          "App offers a smooth experience with a simple expense overview. Setting a budget and tracking your current spending is easy and straightforward."
+        </p>
+        <div class="mt-auto text-gray-900 font-semibold">SD - Santosh Devadiga</div>
+        <div class="text-gray-500 text-sm">Software Engineer</div>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="bg-white shadow-lg rounded-lg p-6 flex flex-col items-center">
+        <div class="flex text-yellow-400 mb-4">
+          <span>★★★★★</span>
+        </div>
+        <p class="text-gray-700 text-sm mb-4">
+          "Much needed app for daily expense tracking. I would recommend this app for expense tracking. Go for it."
+        </p>
+        <div class="mt-auto text-gray-900 font-semibold">SK - Shakir Khan</div>
+        <div class="text-gray-500 text-sm">Business Owner</div>
+      </div>
+
+    </div>
+
+    <!-- Add Your Review Form -->
+    <div class="bg-white shadow-lg rounded-lg p-8 max-w-2xl mx-auto text-left">
+      <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">Add Your Review</h3>
+      <form class="space-y-6">
+        <!-- Name -->
+        <div>
+          <label class="block text-gray-700 font-medium mb-2">Your Name</label>
+          <input type="text" placeholder="Enter your name" class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+        </div>
+
+        <!-- Profession -->
+        <div>
+          <label class="block text-gray-700 font-medium mb-2">Profession</label>
+          <input type="text" placeholder="e.g. Software Engineer" class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+        </div>
+
+        <!-- Rating -->
+        <div>
+          <label class="block text-gray-700 font-medium mb-2">Rating</label>
+          <select class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+            <option>★★★★★</option>
+            <option>★★★★☆</option>
+            <option>★★★☆☆</option>
+            <option>★★☆☆☆</option>
+            <option>★☆☆☆☆</option>
+          </select>
+        </div>
+
+        <!-- Review -->
+        <div>
+          <label class="block text-gray-700 font-medium mb-2">Your Review</label>
+          <textarea rows="4" placeholder="Write your experience..." class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-indigo-500 focus:outline-none"></textarea>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="text-center">
+          <button type="submit" class="bg-indigo-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-indigo-700 transition">
+            Submit Review
+          </button>
+        </div>
+      </form>
+    </div>
+
+  </div>
+</section>
+</body>
+</html>
